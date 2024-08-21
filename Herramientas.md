@@ -4,7 +4,7 @@
 
 Herramientas para usar LLMs de forma local.
 
-1. [ollama](https://ollama.com/){:target="_blank"}
+1. [ollama](https://ollama.com/)
 2. [GPT4All](https://www.nomic.ai/gpt4all)
 3. [LMStudio](https://lmstudio.ai/)
 4. [Jan](https://jan.ai/about)
