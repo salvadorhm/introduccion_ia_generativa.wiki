@@ -17,3 +17,18 @@ Herramientas para usar LLMs en la nube con opciones gratuitas y de pago.
 2. [Groq](https://groq.com/)
 3. [OpenAI](https://platform.openai.com/docs/overview)
 4. [antropic](https://www.anthropic.com/api)
+
+## 3. Herramientas para desarrollar
+
+Herramientas en la nube para desarrollar aplicaciones.
+
+1. [gitpod](https://www.gitpod.io/)
+2. [codespaces](https://github.com/features/codespaces)
+
+## 4. Herramientas para probar la API REST
+
+Herramientas para realizar pruebas con las APIs de tipo REST
+
+1. [Postman](https://www.postman.com/)
+2. [Insomnia](https://insomnia.rest/)
+3. [cURL](https://curl.se/)
